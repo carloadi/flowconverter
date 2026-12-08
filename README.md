@@ -65,7 +65,7 @@ The repository includes `.github/workflows/deploy-pages.yml`, which builds and p
 1. Open the repository's **Settings → Pages**.
 2. Under **Build and deployment → Source**, select **GitHub Actions**.
 3. Open **Actions → Publish PumpFlow to GitHub Pages**. Choose **Run workflow**, select `pumpflow-pwa`, and run it. If a run already failed before Pages was enabled, rerun it after enabling Pages.
-4. Wait for the build and deployment jobs to turn green, then open the deployment URL shown in the run or Pages settings. The expected URL is `https://carloadi.github.io/toolbox/` unless a custom domain is configured.
+4. Wait for the build and deployment jobs to turn green, then open the deployment URL shown in the run or Pages settings. The expected URL is `[https://carloadi.github.io/toolbox/](https://carloadi.github.io/flowconverter/)` unless a custom domain is configured.
 
 If GitHub reports that the `github-pages` environment rejects the branch, open **Settings → Environments → github-pages** and allow `pumpflow-pwa` under deployment branches. If Actions are disabled, enable them under **Settings → Actions → General**, allowing the official GitHub actions used by this workflow.
 
